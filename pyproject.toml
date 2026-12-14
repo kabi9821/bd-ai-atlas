@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bd-ai-atlas"
+version = "0.1.0"
+description = "Free AI APIs usable from Bangladesh: verified limits, models, Bangla support and card requirements"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+bd-ai-atlas = "bd_ai_atlas.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
